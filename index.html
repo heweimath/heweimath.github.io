@@ -463,6 +463,12 @@
                 <span class="pub-journal">Preprint</span>.
                 <span class="pub-year"></span>
             </li>
+            <li>
+                <span class="pub-author">Wei He, Xiaojun Yan</span>, 
+                <a href="https://arxiv.org/pdf/2612.21606" target="_blank" class="pub-title">Cusp distribution and $\ell$-divisibility of cyclotomic L-values</a>. 
+                <span class="pub-journal">Preprint</span>.
+                <span class="pub-year"></span>
+            </li>
         </ul>
         <ul class="pub-list hidden" id="publications-cn">
             <li>
@@ -507,14 +513,26 @@
                 <span class="pub-journal">预印本</span>.
                 <span class="pub-year"></span>
             </li>
+            <li>
+                <span class="pub-author">何伟、颜晓军</span>, 
+                <a href="https://arxiv.org/pdf/2612.21606" target="_blank" class="pub-title">Cusp distribution and $\ell$-divisibility of cyclotomic L-values</a>. 
+                <span class="pub-journal">预印本</span>.
+                <span class="pub-year"></span>
+            </li>
         </ul>
     </section>
 
     <section class="section">
         <h2 id="teaching-title">Teaching</h2>
-        <ul class="teaching-list">
-            <li id="teaching-item-en">Fall 2025: Analysis I (Teaching Assistant) & <a href="https://cdn.jsdelivr.net/gh/heweimath/heweimath.github.io@main/profile/Number_Theory_Seminar.pdf" target="_blank" class="teaching-link">Number Theory Seminar</a></li>
-            <li id="teaching-item-cn" class="hidden">2025年秋季：数学分析 I（助教）、<a href="https://cdn.jsdelivr.net/gh/heweimath/heweimath.github.io@main/profile/Number_Theory_Seminar.pdf" target="_blank" class="teaching-link">数论讨论班</a></li>
+        <ul class="teaching-list" id="teaching-list-en">
+            <li>Fall 2025: Analysis I (Teaching Assistant) & <a href="https://cdn.jsdelivr.net/gh/heweimath/heweimath.github.io@main/profile/Number_Theory_Seminar.pdf" target="_blank" class="teaching-link">Number Theory Seminar</a></li>
+            <li>Spring 2026: Modular Forms</li>
+            <li>Fall 2026: Elementary Number Theory, Number Theory Seminar, Algebraic Number Theory</li>
+        </ul>
+        <ul class="teaching-list hidden" id="teaching-list-cn">
+            <li>2025年秋季：数学分析 I（助教）、<a href="https://cdn.jsdelivr.net/gh/heweimath/heweimath.github.io@main/profile/Number_Theory_Seminar.pdf" target="_blank" class="teaching-link">数论讨论班</a></li>
+            <li>2026年春季：模形式</li>
+            <li>2026年秋季：数论基础、数论讨论班、代数数论</li>
         </ul>
     </section>
 
@@ -617,8 +635,8 @@
                 document.getElementById('publications-en').classList.add('hidden');
                 document.getElementById('teaching-title').textContent = '教学';
                 // 切换教学列表
-                document.getElementById('teaching-item-cn').classList.remove('hidden');
-                document.getElementById('teaching-item-en').classList.add('hidden');
+                document.getElementById('teaching-list-cn').classList.remove('hidden');
+                document.getElementById('teaching-list-en').classList.add('hidden');
                 
                 // 更新联系信息标签
                 document.getElementById('email-label').textContent = '邮箱';
@@ -650,8 +668,8 @@
                 document.getElementById('publications-en').classList.remove('hidden');
                 document.getElementById('teaching-title').textContent = 'Teaching';
                 // 切换教学列表
-                document.getElementById('teaching-item-en').classList.remove('hidden');
-                document.getElementById('teaching-item-cn').classList.add('hidden');
+                document.getElementById('teaching-list-en').classList.remove('hidden');
+                document.getElementById('teaching-list-cn').classList.add('hidden');
                 
                 // 更新联系信息标签
                 document.getElementById('email-label').textContent = 'Email';
